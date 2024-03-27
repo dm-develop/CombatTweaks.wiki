@@ -8,7 +8,7 @@ First of all, you will need to install [Melon Loader](https://melonwiki.xyz/#/),
 Follow their [installation instructions](https://melonwiki.xyz/#/?id=automated-installation) and run the game at least once to make sure everything is set up correctly. 
 
 After that, copy the CombatTweaks.dll to the "Mod" folder in your Farthest frontier folder.
-You can find the latest version of the mod .dll in the [Releases](https://github.com/dm-develop/CombatTweaks /releases/) section of this repository.
+You can find the latest version of the mod .dll in the [Releases](https://github.com/dm-develop/CombatTweaks/releases/) section of this repository.
 
 # What does the mod do?
 The mod provides a config file which allows users to tweak various aspects of combat in farthest frontier.
